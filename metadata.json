@@ -1,0 +1,6 @@
+{
+  "name": "MAGGO OPTICS",
+  "description": "Premium Eyewear, Optical Retail, Spectacles, Sunglasses, Contact Lenses and Vision Care in Vikaspuri, New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

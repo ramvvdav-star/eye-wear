@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --maggo-charcoal: #191919;
+    --maggo-black: #111111;
+    --maggo-ivory: #F4F0E8;
+    --maggo-soft-white: #FCFBF8;
+    --maggo-champagne: #B59A75;
+    --maggo-stone: #D9D0C3;
+    --maggo-grey: #85817B;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #FCFBF8;
+    color: #191919;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FCFBF8;
+    color: #191919;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom hairline architectural focus ring */
+*:focus-visible {
+  outline: 2px solid #B59A75;
+  outline-offset: 2px;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F0E8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D9D0C3;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B59A75;
+}
